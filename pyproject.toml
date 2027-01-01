@@ -25,16 +25,23 @@ dependencies = [
 Repository = "https://github.com/vedicreader/awseasy"
 Documentation = "https://vedicreader.github.io/awseasy/"
 
-[project.entry-points.nbdev]
-awseasy = "awseasy._modidx:d"
 
+[project.entry-points.fastship]
+awseasy = "awseasy._modidx:d"
 [tool.hatch.version]
 path = "awseasy/__init__.py"
 
 [tool.hatch.build.targets.wheel]
 packages = ["awseasy"]
 
-[tool.nbdev]
-
+[tool.fastship]
+ship-path = "nbs"
+math = "dollars"
+title = "awseasy"
+site-url = "https://vedicreader.github.io/awseasy"
+description = "AWS cloud provisioning for GenAI workloads with enterprise compliance"
+open-graph = true
+twitter-card = true
+toc = true
 [dependency-groups]
-dev = ["nbdev>=3.0.12"]
+dev = ["fastship>=0.1.56; python_version >= '3.11'"]
