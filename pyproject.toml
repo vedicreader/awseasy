@@ -36,6 +36,7 @@ packages = ["awseasy"]
 
 [tool.fastship]
 ship-path = "nbs"
+branch = "claude/aws-azeasy-equivalent-VsHka"
 math = "dollars"
 title = "awseasy"
 site-url = "https://vedicreader.github.io/awseasy"
